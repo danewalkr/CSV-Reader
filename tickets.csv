@@ -1,0 +1,9 @@
+ticket_id,issue_description,date_submitted,resolution_time_hours
+1001,App crashes when clicking on login,2025-08-15,4
+1002,Payment page not loading,2025-08-15,6
+1003,Unable to reset password,2025-08-16,2
+1004,App is slow on startup,2025-08-16,8
+1005,Login button unresponsive on mobile,2025-08-17,3
+1006,Notifications not being received,2025-08-17,5
+1007,Error 500 when uploading file,2025-08-18,7
+1008,Profile picture upload fails,2025-08-18,4

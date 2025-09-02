@@ -1,0 +1,16 @@
+Tickets per Day:
+date_submitted
+2025-08-15    2
+2025-08-16    2
+2025-08-17    2
+2025-08-18    2
+
+Average Resolution Time (hrs):
+4.88
+
+Top 5 Common Words:
+app: 2
+login: 2
+crashes: 1
+clicking: 1
+payment: 1

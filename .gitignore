@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+.env.*
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Configs & secrets
+config.json
+
+# Databases (keep schema.sql & queries.sql, ignore actual db/data files)
+*.sqlite
+*.sqlite3
+*.db
+data/
+
+# Logs
+*.log
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE/editor junk
+.vscode/
+.idea/
+
+# Build/distribution
+*.egg
+*.egg-info/
+dist/
+build/
